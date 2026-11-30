@@ -5,7 +5,7 @@ Takeaway API.
 
 ## Prerequisites
 
-- .NET 10 SDK
+- .NET 11 SDK
 - Google Cloud Platform account
 - Git
 
